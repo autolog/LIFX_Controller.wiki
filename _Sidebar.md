@@ -8,17 +8,17 @@
 
 ### [Installation and Setup](installation-and-setup)
 
-  * [Prerequisites](installation#prereqs)
+  * [Prerequisites](installation-and-setup#prereqs)
 
-  * [Before Installation](installation#before-installation)
+  * [Before Installation](installation-and-setup#before-installation)
 
-  * [Install](installation#install)
+  * [Install](installation-and-setup#install)
 
-  * [Plugin Configuration](installation#plugin-configuration)
+  * [Plugin Configuration](installation-and-setup#plugin-configuration)
 
-  * [Plugin Menu](installation#plugin-menu)
+  * [Plugin Menu](installation-and-setup#plugin-menu)
 
-  * [Device Configuration](installation#device-configuration)
+  * [Device Configuration](installation-and-setup#device-configuration)
 
 ### [Usage](usage)
 
