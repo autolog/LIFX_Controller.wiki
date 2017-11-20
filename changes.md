@@ -1,4 +1,4 @@
-### Version 5.0.0 - 5.0.6
+### Version 5.0.0 - 5.0.7
 
 * **Discovery**
 
@@ -11,7 +11,6 @@
 * **Support for New LIFX devices**
 
     Support new devices, including: LIFX Z 2, LIFX Downlight, LIFX Mini, LIFX Mini White, LIFX Mini Day and Dusk, LIFX GU10 etc.
-
 
 * **Documentation**
 
