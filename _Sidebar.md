@@ -1,6 +1,6 @@
-# 
+![Icon](wiki_images/icon.png)
 
-# ![Icon](wiki_images/icon.png) LIFX Controller
+# LIFX Controller
 
 ### [Home](Home)
 

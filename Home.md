@@ -7,9 +7,6 @@ The plugin makes extensive use of the [lifxlan library][3] by Meghan Clark for w
 
 It is **strongly recommended** to read this wiki documentation to familiarise yourself with the new way of working which is substantially different to earlier plugin versions (V1, V2 and V3).
 
-**The latest release is available here: [https://github.com/autolog/LIFX_Controller/releases][5]**
-
 [1]: https://www.indigodomo.com
 [2]: https://www.lifx.com
 [3]: https://github.com/mclarkk/lifxlan
-[5]: https://github.com/autolog/LIFX_Controller/releases
